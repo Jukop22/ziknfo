@@ -1,4 +1,4 @@
-import{c as o,aS as s}from"./index-B_o9AWkP.js";import{r,j as c}from"./vendor-DSMxM14U.js";/**
+import{c as o,a2 as s}from"./index-UjNE9SOP.js";import{r,j as c}from"./vendor-DSMxM14U.js";/**
  * @license lucide-react v0.475.0 - ISC
  *
  * This source code is licensed under the ISC license.
